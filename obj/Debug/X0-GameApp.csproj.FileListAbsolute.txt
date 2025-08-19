@@ -1,0 +1,11 @@
+C:\Users\criso\Desktop\C# .NET Projects\XO-GameMySecondAppDesktop\X0-GameApp\obj\Debug\X0-GameApp.csproj.AssemblyReference.cache
+C:\Users\criso\Desktop\C# .NET Projects\XO-GameMySecondAppDesktop\X0-GameApp\obj\Debug\X0_GameApp.Form1.resources
+C:\Users\criso\Desktop\C# .NET Projects\XO-GameMySecondAppDesktop\X0-GameApp\obj\Debug\X0_GameApp.Properties.Resources.resources
+C:\Users\criso\Desktop\C# .NET Projects\XO-GameMySecondAppDesktop\X0-GameApp\obj\Debug\X0-GameApp.csproj.GenerateResource.cache
+C:\Users\criso\Desktop\C# .NET Projects\XO-GameMySecondAppDesktop\X0-GameApp\obj\Debug\X0-GameApp.csproj.CoreCompileInputs.cache
+C:\Users\criso\Desktop\C# .NET Projects\XO-GameMySecondAppDesktop\X0-GameApp\bin\Debug\X0-GameApp.exe.config
+C:\Users\criso\Desktop\C# .NET Projects\XO-GameMySecondAppDesktop\X0-GameApp\bin\Debug\X0-GameApp.exe
+C:\Users\criso\Desktop\C# .NET Projects\XO-GameMySecondAppDesktop\X0-GameApp\bin\Debug\X0-GameApp.pdb
+C:\Users\criso\Desktop\C# .NET Projects\XO-GameMySecondAppDesktop\X0-GameApp\obj\Debug\X0-GameApp.exe
+C:\Users\criso\Desktop\C# .NET Projects\XO-GameMySecondAppDesktop\X0-GameApp\obj\Debug\X0-GameApp.pdb
+C:\Users\criso\Desktop\C# .NET Projects\XO-GameMySecondAppDesktop\X0-GameApp\obj\Debug\X0-GameApp.exe.config
